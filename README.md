@@ -19,7 +19,7 @@ This project implements a laser-based security system using an LDR (Light Depend
 
 * Thonny Python IDE
 * Raspbian OS
-* 
+  
 ## Working
 
 * The laser beam is continuously focused on the LDR
